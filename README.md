@@ -31,8 +31,3 @@ python main.py ask "这份报告的主要内容是什么？" --config base
 ```
 
 `run-all` 会调用外部解析及向量化服务；`ask` 会调用模型服务，需自行确保账户权限和额度。模型名及服务地址沿用本地代码，使用前请确认服务可用性；配置位于 `src/pipeline.py` 及相关 API 模块。
-
-
-## 来源与许可
-
-本项目基于 [IlyaRice/RAG-Challenge-2](https://github.com/IlyaRice/RAG-Challenge-2) 的代码进行本地改编，保留原始 MIT 许可证及版权声明。原项目的比赛成绩属于原作者，不代表本仓库的独立评测结果。

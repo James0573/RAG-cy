@@ -1,6 +1,6 @@
 # RAG-cy
 
-企业文档 RAG 问答项目的核心代码版本：MinerU PDF 解析、Markdown 分块、DashScope Embedding、FAISS 检索、父文档检索、LLM 重排序及结构化问答。
+知识文档 RAG 问答项目的核心代码版本：MinerU PDF 解析、Markdown 分块、DashScope Embedding、FAISS 检索、父文档检索、LLM 重排序及结构化问答。
 
 ## 文件结构
 
